@@ -6,7 +6,7 @@ The NDC protocol is big. This wiki will add explanation and notes for part of th
 
 We will concentrate on the discovery and the delivery of the AirshoppingRq/Rs part of the equation.
 
-This aggregator will store and maintain a list of [[Airline Profile| Airline Profiles]] which give direction on what kind of requests (affinity or attribute based) each Airline will respond to.
+This aggregator will store and maintain a list of [[Airline Profiles| Airline Profile]] which give direction on what kind of requests (affinity or attribute based) each Airline will respond to.
 
 The nature of NDC means that
 
